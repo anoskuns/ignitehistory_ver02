@@ -12,6 +12,8 @@ Link Player  WebApp: https://ignitehistory-ver02.vercel.app/
 **Ignite History** là dự án boardgame mang tính đột phá, kết hợp hoàn hảo giữa bàn cờ vật lý (Physical) và ứng dụng kỹ thuật số thời gian thực (Digital)
 Trọng tâm của trò chơi là loại bỏ hoàn toàn việc tính toán tiền giấy thủ công. Thay vào đó, người chơi sử dụng Smartphone để quản lý tài sản, thực hiện giao dịch và chinh phục các thử thách lịch sử ngẫu nhiên, biến việc học trở nên kịch tính và hiện đại hơn bao giờ hết.
 
+![Broucher tổng quan dự án Ignite History](./src/assets/Broucher.png)
+
 ## 📦 2. Thành Phần Bộ Game (Dụng Cụ)
 
 * **Bàn cờ vật lý:** Bàn cờ 40 ô trải qua 4 thời kỳ lịch sử, được in chất lượng cao trên giấy khổ A3.
@@ -21,11 +23,17 @@ Trọng tâm của trò chơi là loại bỏ hoàn toàn việc tính toán ti�
 * **Hệ thống Quản trò (Triều Đình):** 1 laptop mở Web-App đóng vai trò máy chủ điều phối luật chơi.
 * **Thiết bị người chơi:** Điện thoại thông minh (smartphone) có kết nối mạng để đăng nhập vào phòng chơi chung.
 
+![Bàn cờ Ignite History](./src/assets/ban_co.png)
+
 ## ⚙️ 3. Hướng Dẫn Thiết Lập (Setup)
 1. **Chuẩn bị vật lý:** Trải bàn cờ ra bàn phẳng. Mỗi người chơi chọn 1 quân cờ đặt ở ô Bắt đầu. Đặt bộ Thẻ Vận Mệnh vào đúng vị trí trên bàn.
 2. **Thiết lập Triều Đình (Quản trò):** Quản trò mở laptop, truy cập vào trang Admin, bấm tạo phòng và thiết lập thời gian chơi (VD: 30 phút).
 3. **Người chơi tham gia:** Quản trò cung cấp Mã Phòng (hoặc mã QR). Người chơi dùng smartphone quét mã, đăng nhập và tự động nhận vốn khởi điểm hiển thị trên điện thoại. 
 4. **Quản trò bấm "Bắt Đầu"** trên hệ thống để khởi động đồng hồ đếm ngược.
+
+![Giao diện trang Admin khi tạo phòng chơi](./src/assets/Giao_dien_quan_tro.png)
+
+![Giao diện Player](./src/assets/giao_dien_player.png)
 
 ## 🚀 4. Cơ Chế Trò Chơi Cốt Lõi (Gameplay)
 Lối chơi diễn ra theo lượt. Tới lượt của mình, người chơi đổ 2 xúc xắc vật lý và di chuyển quân cờ tương ứng. Tùy vào ô dừng lại, người chơi sẽ thao tác trực tiếp trên điện thoại.
